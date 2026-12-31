@@ -52,7 +52,7 @@
         if (btnDark)  { btnDark.classList.toggle('active', next === 'dark');  btnDark.setAttribute('aria-pressed',  String(next === 'dark')); }
         if (btnLight) { btnLight.classList.toggle('active', next === 'light'); btnLight.setAttribute('aria-pressed', String(next === 'light')); }
         const meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', next === 'dark' ? '#070a12' : '#f4f6fb');
+        if (meta) meta.setAttribute('content', next === 'dark' ? '#0D141E' : '#F1F5F9');
     }
 
     if (btnDark)  btnDark.addEventListener('click',  () => applyTheme('dark'));
