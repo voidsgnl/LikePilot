@@ -1,5 +1,5 @@
 // Service Worker for LikePilot - Performance Optimization
-const STATIC_CACHE = 'likepilot-static-v1.0.36';
+const STATIC_CACHE = 'likepilot-static-v1.0.37';
 const DYNAMIC_CACHE = 'likepilot-dynamic-v1.0.33';
 
 const STATIC_ASSETS = [
@@ -21,6 +21,8 @@ const STATIC_ASSETS = [
     '/static/workspace-navigation.css',
     '/static/floating-dashboard.css',
     '/static/auth.css',
+    '/static/nexus-theme.css',
+    '/static/nexus-auth.css',
     '/static/login.js',
 ];
 
